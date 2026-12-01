@@ -67,7 +67,7 @@ if (found.length) {
 }
 
 const bytes = statSync(outfile).size;
-if (bytes > 220_000) {
+if (bytes > 260_000) { // React 19 production bundle is ~237 KB
   throw new Error(`tweaks.js is ${bytes} bytes; expected the production React build`);
 }
 
